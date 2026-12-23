@@ -1,0 +1,34 @@
+import PlanarTverberg.CheckedCertificates.B8.CountData
+
+
+/-!
+Paper sections: §2, Words at sites and crossings; §6, The finite system and the
+certificates.
+
+Proves a batch of exact arithmetic checks on the local count and profile tables. The
+certificate here is for 9 parts.
+-/
+
+
+/-! Kernel range checks for the packed count tables. -/
+
+open PlanarTverberg.CertificateData.B8 PlanarTverberg.PackedCounts
+
+set_option maxRecDepth 4096
+set_option maxHeartbeats 20000000
+
+namespace PlanarTverberg.CheckedCertificates.B8
+
+theorem checked_site_left_1720 : rangeOK 3440 2 siteLeftTest = true := by
+  decide +kernel
+
+theorem checked_site_left_1721 : rangeOK 3442 2 siteLeftTest = true := by
+  decide +kernel
+
+theorem checked_site_left_1722 : rangeOK 3444 2 siteLeftTest = true := by
+  decide +kernel
+
+theorem checked_site_left_1723 : rangeOK 3446 2 siteLeftTest = true := by
+  decide +kernel
+
+end PlanarTverberg.CheckedCertificates.B8

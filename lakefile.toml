@@ -1,0 +1,14 @@
+name = "planarTverberg"
+version = "1.0.0"
+defaultTargets = ["PlanarTverberg"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "PlanarTverberg"
+roots = ["PlanarTverberg", "AffineWord", "AngularCheck", "Audit"]
+globs = ["PlanarTverberg.*", "AffineWord", "AngularCheck", "Audit"]
+moreLeanArgs = ["-s65536", "-DmaxRecDepth=12288", "-DmaxHeartbeats=30000000"]

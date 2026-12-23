@@ -1,0 +1,81 @@
+import PlanarTverberg.CertificateData.B7.Core
+
+
+/-!
+Paper section: §6, The finite system and the certificates.
+
+Contains data or exact checks for the finite inequalities on words with a crossing
+cut. The certificate here is for 8 parts.
+-/
+
+
+open AngularCheck
+open PlanarTverberg.CertificateData.B7
+set_option maxRecDepth 8192
+set_option maxHeartbeats 20000000
+
+theorem PlanarTverberg.CertificateData.B7.checked_cross03part0005 :
+    (checkRange (fun w => cert.crossOK w 3) 10240 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10304 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10368 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10432 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10496 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10560 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10624 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10688 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10752 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10816 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10880 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 10944 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11008 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11072 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11136 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11200 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11264 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11328 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11392 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11456 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11520 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11584 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11648 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11712 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11776 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11840 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11904 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 11968 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 12032 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 12096 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 12160 64 = true) ∧
+    (checkRange (fun w => cert.crossOK w 3) 12224 64 = true) := by
+  exact ⟨(by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel),
+    (by decide +kernel)⟩

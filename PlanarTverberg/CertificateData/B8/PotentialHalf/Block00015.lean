@@ -1,0 +1,19 @@
+import AngularCheck
+
+
+/-!
+Paper section: §6, The finite system and the certificates.
+
+Stores entries giving the complement-odd integer potential. The certificate here is
+for 9 parts.
+-/
+
+
+open AngularCheck
+
+namespace PlanarTverberg.CertificateData.B8
+
+noncomputable def potentialHalfBlock00015 : Nat → Nat :=
+  (tableBranch 10 (fun _ => 17179869184) (tableBranch 9 (fun _ => 17179869184) (tableBranch 8 (fun _ => 17179869184) (tableBranch 7 (fun _ => 17179869184) (tableBranch 6 (fun _ => 17179869184) (tableBranch 5 (fun _ => 17179869184) (tableLeaf 7795282049914330543324684364509165070598564159361477122309481591732366308650596735673058064082930108975808772131190017596331649938046091821630024105632296312520657631474120896769805541313047990870848307517939477387750931692219295446846815115782952730979357988458335452838453727597387782991361351919639780139175692688062160658064683827200 32 35 34359738368)))))))
+
+end PlanarTverberg.CertificateData.B8
